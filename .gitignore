@@ -1,0 +1,19 @@
+# Python cache files (auto-generated, not needed in Git)
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment folder
+venv/
+.venv/
+
+# IMPORTANT: secret environment variables file (contains API keys!)
+.env
+
+# Editor-specific files
+.vscode/
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
